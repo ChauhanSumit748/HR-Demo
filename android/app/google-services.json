@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "348496003604",
+    "project_id": "hr-poc-cdec5",
+    "storage_bucket": "hr-poc-cdec5.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:348496003604:android:00086640822cb048279d01",
+        "android_client_info": {
+          "package_name": "com.preeshe.hr_demo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "348496003604-4dhltbt8dta1kq5i21drm4rastgi0aqo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.preeshe.hr_demo",
+            "certificate_hash": "f376ab1e297bec12cce2e91c7b8a83f0dc70d9e9"
+          }
+        },
+        {
+          "client_id": "348496003604-fto60d2vvn56v1bnfpp1igvts9nkic13.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5H5RomReLgaCbH0ezfQ6sOvKtXQES7kc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "348496003604-d42r50kc2aieg4ioqe9rikkpscmbtv54.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "348496003604-k5ptljto8mtec9gucn44gsbi47gptn69.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.preeshe.hrDemo"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
